@@ -10,7 +10,7 @@ import Contacto from './pages/Contacto.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter basename="/Lenguaje4-React">
+    <BrowserRouter basename="/Lenguaje4-TP4">
       <Routes>
         <Route element={<App />}>
           <Route index element={<Home />} />           
