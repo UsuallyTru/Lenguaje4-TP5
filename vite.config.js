@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: "/Lenguaje4-TP4/",
+  base: "/Lenguaje4-TP5/",
 })
